@@ -1,0 +1,10 @@
+Cache size in bytes
+t5a.aot: 63045632
+t20a.aot: 83836928
+t60a.aot: 97714176
+t5b.aot: 63602688
+t20b.aot: 84508672
+t60b.aot: 99401728
+t5c.aot: 63209472
+t20c.aot: 84951040
+t60c.aot: 100073472

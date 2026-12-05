@@ -66,11 +66,13 @@ java -XX:+UnlockDiagnosticVMOptions -XX:-AOTCodeCaching \
 * `aot-code-entries.txt` – how much AOT code the caches from training runs of 5, 20 and 60 rounds contain (`-Xlog:aot`)
 * `gc-mismatch.txt` – what happens when the cache was created with G1 and the application starts with the Serial, Parallel or Z garbage collector
 
-`scripts/run-code-compilation-training-repeat.sh <path-to-jdk-28> <machine-id> <build-name>` repeats the training-length measurement with three independently created caches per training length, in about 10 minutes. The article's table on the training length comes from the run on 28-ea+20:
+The results in `results/code-compilation/apple-m5-pro/` are from 2026-12-05 on JDK 28-ea+26. The first version of the article used a run on 28-ea+20 (2026-11-05 and 2026-11-07); those files are in the Git history up to commit `f101e40`.
+
+`scripts/run-code-compilation-training-repeat.sh <path-to-jdk-28> <machine-id> <build-name>` repeats the training-length measurement with three independently created caches per training length, in about 10 minutes. The article's table on the training length comes from the run on 28-ea+26; the runs on 28-ea+20 and 28-ea+23 are kept for comparison:
 
 * `compile-training-repeat-<build>.csv`, `compile-training-repeat-summary-<build>.txt` – 9 caches (5, 20 and 60 training rounds, three each), 8 runs with 60 rounds per cache
 * `training-repeat-caches-<build>.txt`, `training-repeat-environment-<build>.txt` – cache sizes, JDK build and load
-* `training-repeat-aot-code-ea20.txt` – how much AOT code each of the nine caches on 28-ea+20 contains (`-Xlog:aot`)
+* `training-repeat-aot-code-<build>.txt` – how much AOT code each of the nine caches contains (`-Xlog:aot`), for 28-ea+20 and 28-ea+26
 
 ### Method profiles (JEP 515)
 

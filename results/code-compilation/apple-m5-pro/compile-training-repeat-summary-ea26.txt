@@ -1,0 +1,118 @@
+results/code-compilation/apple-m5-pro/compile-training-repeat-ea26.csv: 8 runs per variant, quartiles Q1 / median / Q3
+
+t5a: java -XX:AOTCache=target/code-compilation-repeat/t5a.aot -cp target/code-compilation-repeat/AotCompile.jar AotCompile 60
+  wall time [ms]:      4556.9 / 4558.9 / 4565.9
+  iteration 1 [ms]:    259.2 / 260.5 / 262.5
+  median per iteration [ms]: 260.5 141.5 115 100 92.5 120 111.5 105.5 94.5 78 86 73 75 84.5 81.5 78.5 80.5 83 71.5 64 73 67 65 66.5 67 69 65 67.5 64.5 65.5 64.5 62.5 66 63 61 62 62.5 61 60.5 59 60.5 62 60 60 59 59 63 61 59 58 57 61 58 60 59 59 56 56 56 57
+  iterations 1-1, mean per iteration [ms]: 259.2 / 260.5 / 262.5
+  iterations 2-5, mean per iteration [ms]: 111.1 / 112.1 / 112.8
+  iterations 6-10, mean per iteration [ms]: 101.1 / 101.7 / 103.0
+  iterations 11-20, mean per iteration [ms]: 77.4 / 77.8 / 78.2
+  iterations 21-30, mean per iteration [ms]: 66.5 / 67.0 / 67.3
+  iterations 31-40, mean per iteration [ms]: 62.1 / 62.3 / 62.8
+  iterations 41-50, mean per iteration [ms]: 60.2 / 60.5 / 60.7
+  iterations 51-60, mean per iteration [ms]: 58.0 / 58.0 / 58.3
+
+t5b: java -XX:AOTCache=target/code-compilation-repeat/t5b.aot -cp target/code-compilation-repeat/AotCompile.jar AotCompile 60
+  wall time [ms]:      4589.1 / 4595.3 / 4606.5
+  iteration 1 [ms]:    259.2 / 261.0 / 266.2
+  median per iteration [ms]: 261 139.5 113 101.5 92 123.5 110 102 94.5 79 85 74 74 86.5 84 81.5 84.5 82 71 64 71 67 67 68 67 67.5 64 66 64 67 65.5 64.5 65.5 64 61.5 63 63.5 62 63 60.5 62 63 61 61 60 62 61.5 62.5 60 58 59.5 60 58 60 60 60.5 57 56.5 57 58
+  iterations 1-1, mean per iteration [ms]: 259.2 / 261.0 / 266.2
+  iterations 2-5, mean per iteration [ms]: 110.4 / 111.4 / 112.2
+  iterations 6-10, mean per iteration [ms]: 101.8 / 102.0 / 102.8
+  iterations 11-20, mean per iteration [ms]: 78.4 / 78.8 / 79.2
+  iterations 21-30, mean per iteration [ms]: 66.8 / 66.9 / 67.0
+  iterations 31-40, mean per iteration [ms]: 63.2 / 63.8 / 64.2
+  iterations 41-50, mean per iteration [ms]: 60.8 / 61.0 / 61.4
+  iterations 51-60, mean per iteration [ms]: 58.5 / 58.8 / 58.9
+
+t5c: java -XX:AOTCache=target/code-compilation-repeat/t5c.aot -cp target/code-compilation-repeat/AotCompile.jar AotCompile 60
+  wall time [ms]:      4545.7 / 4550.6 / 4564.6
+  iteration 1 [ms]:    260.2 / 261.0 / 262.0
+  median per iteration [ms]: 261 138.5 107 100 93.5 121.5 112 107.5 96 81.5 82.5 71.5 74 85.5 80 77 80 86.5 73 65.5 72 68 64 67 65.5 65.5 62 65 64 68 64 62.5 66 63 61 60.5 60 62.5 61.5 59.5 59 61 63 62 59.5 61 64.5 60.5 59 57.5 57 60 58 60 58 58 57 56.5 56 56.5
+  iterations 1-1, mean per iteration [ms]: 260.2 / 261.0 / 262.0
+  iterations 2-5, mean per iteration [ms]: 108.6 / 109.8 / 111.2
+  iterations 6-10, mean per iteration [ms]: 102.8 / 103.4 / 104.4
+  iterations 11-20, mean per iteration [ms]: 77.4 / 77.6 / 78.0
+  iterations 21-30, mean per iteration [ms]: 65.7 / 66.0 / 66.5
+  iterations 31-40, mean per iteration [ms]: 61.8 / 62.1 / 62.3
+  iterations 41-50, mean per iteration [ms]: 60.5 / 61.0 / 61.7
+  iterations 51-60, mean per iteration [ms]: 57.5 / 57.8 / 58.2
+
+t20a: java -XX:AOTCache=target/code-compilation-repeat/t20a.aot -cp target/code-compilation-repeat/AotCompile.jar AotCompile 60
+  wall time [ms]:      4380.3 / 4393.9 / 4413.1
+  iteration 1 [ms]:    248.0 / 252.5 / 255.8
+  median per iteration [ms]: 252.5 133 104 88 77 75 73 69 71.5 70 69.5 78 81 77.5 72.5 73.5 67 68 69 64.5 86 69 65 66 72.5 69 65 72.5 65 64 66 64.5 62 65.5 63 64 63 61 60 59 80 64 62 61 60 63 60 59 58.5 58 63 62 61 60 59 66.5 61 58.5 59 58
+  iterations 1-1, mean per iteration [ms]: 248.0 / 252.5 / 255.8
+  iterations 2-5, mean per iteration [ms]: 99.8 / 100.4 / 100.9
+  iterations 6-10, mean per iteration [ms]: 71.2 / 71.8 / 72.0
+  iterations 11-20, mean per iteration [ms]: 71.8 / 72.1 / 72.6
+  iterations 21-30, mean per iteration [ms]: 69.2 / 69.4 / 69.7
+  iterations 31-40, mean per iteration [ms]: 62.5 / 62.7 / 63.5
+  iterations 41-50, mean per iteration [ms]: 62.7 / 62.8 / 63.1
+  iterations 51-60, mean per iteration [ms]: 60.6 / 61.2 / 61.6
+
+t20b: java -XX:AOTCache=target/code-compilation-repeat/t20b.aot -cp target/code-compilation-repeat/AotCompile.jar AotCompile 60
+  wall time [ms]:      4413.5 / 4432.2 / 4440.2
+  iteration 1 [ms]:    249.5 / 252.5 / 255.0
+  median per iteration [ms]: 252.5 133 114.5 87.5 79 72.5 71 70 75 73 71 79 75 76 75 74.5 70.5 69 67.5 66 79.5 68 65 66.5 72.5 69 65 75.5 67 64.5 66 67 62 65 62 64 62.5 66.5 61.5 60 70 64 63.5 62.5 62 61.5 61 64 60 59 60 64 64 59.5 59.5 64.5 63 60 59 59
+  iterations 1-1, mean per iteration [ms]: 249.5 / 252.5 / 255.0
+  iterations 2-5, mean per iteration [ms]: 102.1 / 103.1 / 105.2
+  iterations 6-10, mean per iteration [ms]: 72.2 / 72.6 / 73.8
+  iterations 11-20, mean per iteration [ms]: 72.0 / 72.5 / 72.6
+  iterations 21-30, mean per iteration [ms]: 68.8 / 69.3 / 69.8
+  iterations 31-40, mean per iteration [ms]: 63.8 / 64.2 / 64.3
+  iterations 41-50, mean per iteration [ms]: 62.7 / 63.0 / 63.4
+  iterations 51-60, mean per iteration [ms]: 61.2 / 61.3 / 61.5
+
+t20c: java -XX:AOTCache=target/code-compilation-repeat/t20c.aot -cp target/code-compilation-repeat/AotCompile.jar AotCompile 60
+  wall time [ms]:      4406.7 / 4437.1 / 4465.4
+  iteration 1 [ms]:    250.5 / 254.0 / 258.0
+  median per iteration [ms]: 254 137.5 107 88.5 83.5 74 74 68.5 72 73.5 69.5 77 79 76 73.5 78.5 67.5 70 69.5 65 78.5 68 66 65.5 72.5 69 66 74 68 64 66 65.5 62 64 63 63 63 61 70.5 61 70 65 64 64.5 63 60.5 61 61.5 60 59.5 59.5 62 62.5 61 59.5 62 62 61 60 59
+  iterations 1-1, mean per iteration [ms]: 250.5 / 254.0 / 258.0
+  iterations 2-5, mean per iteration [ms]: 103.8 / 104.1 / 104.9
+  iterations 6-10, mean per iteration [ms]: 71.4 / 72.6 / 73.8
+  iterations 11-20, mean per iteration [ms]: 72.3 / 72.5 / 73.2
+  iterations 21-30, mean per iteration [ms]: 68.9 / 69.2 / 69.6
+  iterations 31-40, mean per iteration [ms]: 63.7 / 64.1 / 64.7
+  iterations 41-50, mean per iteration [ms]: 62.7 / 62.8 / 63.3
+  iterations 51-60, mean per iteration [ms]: 60.7 / 60.8 / 61.5
+
+t60a: java -XX:AOTCache=target/code-compilation-repeat/t60a.aot -cp target/code-compilation-repeat/AotCompile.jar AotCompile 60
+  wall time [ms]:      4355.4 / 4413.1 / 4443.2
+  iteration 1 [ms]:    247.2 / 252.0 / 257.2
+  median per iteration [ms]: 252 135 112.5 90 78 73 72 69 77.5 76 69.5 77.5 77.5 74.5 74.5 76 70 78 71 66.5 68.5 69 70 64 65 66 66 67.5 63 63.5 62 64 63.5 63 62 61.5 63 62.5 62.5 61.5 62 64 65 62 61 60 62 61 63 62 60 62.5 60 60 60.5 63 63 59.5 59 59
+  iterations 1-1, mean per iteration [ms]: 247.2 / 252.0 / 257.2
+  iterations 2-5, mean per iteration [ms]: 103.4 / 104.4 / 106.4
+  iterations 6-10, mean per iteration [ms]: 73.3 / 73.7 / 75.0
+  iterations 11-20, mean per iteration [ms]: 72.6 / 73.2 / 74.4
+  iterations 21-30, mean per iteration [ms]: 65.2 / 66.5 / 67.1
+  iterations 31-40, mean per iteration [ms]: 62.1 / 62.5 / 63.2
+  iterations 41-50, mean per iteration [ms]: 61.7 / 62.3 / 62.9
+  iterations 51-60, mean per iteration [ms]: 60.0 / 60.8 / 61.3
+
+t60b: java -XX:AOTCache=target/code-compilation-repeat/t60b.aot -cp target/code-compilation-repeat/AotCompile.jar AotCompile 60
+  wall time [ms]:      4360.5 / 4368.2 / 4417.4
+  iteration 1 [ms]:    246.5 / 249.0 / 253.8
+  median per iteration [ms]: 249 129.5 109 90.5 78.5 73 72 72.5 72 80 80 82.5 69 76.5 76 78 69.5 66.5 67.5 68 72.5 66 66 64 64 67 66 64.5 65 65 66 65.5 62 61 62 65 61.5 62 63 62 65 61 63 62 62 62 60 60 61 62 60.5 61 60.5 60 61.5 60 61 60 59 60
+  iterations 1-1, mean per iteration [ms]: 246.5 / 249.0 / 253.8
+  iterations 2-5, mean per iteration [ms]: 101.8 / 102.6 / 103.2
+  iterations 6-10, mean per iteration [ms]: 73.6 / 73.7 / 74.6
+  iterations 11-20, mean per iteration [ms]: 73.0 / 73.3 / 74.3
+  iterations 21-30, mean per iteration [ms]: 65.5 / 66.2 / 66.9
+  iterations 31-40, mean per iteration [ms]: 62.6 / 62.8 / 63.5
+  iterations 41-50, mean per iteration [ms]: 61.5 / 61.7 / 62.1
+  iterations 51-60, mean per iteration [ms]: 60.1 / 60.2 / 61.2
+
+t60c: java -XX:AOTCache=target/code-compilation-repeat/t60c.aot -cp target/code-compilation-repeat/AotCompile.jar AotCompile 60
+  wall time [ms]:      4394.3 / 4421.1 / 4487.8
+  iteration 1 [ms]:    252.0 / 253.0 / 256.8
+  median per iteration [ms]: 253 129.5 116.5 97.5 84 73 74 73.5 91 78 80.5 77 77 70 72 69 70 74 67 67.5 66.5 68 68 65 63.5 66 65 69.5 64.5 64 64 65 66.5 62 61 62 64 62.5 64 63 62 64 63 63 62 60 62 60 60.5 61 60 63 61 60.5 60.5 59 62 60.5 60.5 60
+  iterations 1-1, mean per iteration [ms]: 252.0 / 253.0 / 256.8
+  iterations 2-5, mean per iteration [ms]: 105.1 / 107.6 / 108.0
+  iterations 6-10, mean per iteration [ms]: 77.2 / 77.8 / 79.1
+  iterations 11-20, mean per iteration [ms]: 72.0 / 72.5 / 73.4
+  iterations 21-30, mean per iteration [ms]: 65.6 / 66.5 / 67.4
+  iterations 31-40, mean per iteration [ms]: 62.7 / 63.8 / 64.1
+  iterations 41-50, mean per iteration [ms]: 61.4 / 61.7 / 62.4
+  iterations 51-60, mean per iteration [ms]: 60.3 / 60.8 / 61.3

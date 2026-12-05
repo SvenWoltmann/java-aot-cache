@@ -1,17 +1,10 @@
-Date: 2026-11-05T21:16Z
+Date: 2026-12-04T23:53Z
 CPU: Apple M5 Pro
 Logical CPUs: 18
 
 openjdk version "28-ea" 2027-03-23
-OpenJDK Runtime Environment (build 28-ea+20-1588)
-OpenJDK 64-Bit Server VM (build 28-ea+20-1588, mixed mode, sharing)
+OpenJDK Runtime Environment (build 28-ea+26-2195)
+OpenJDK 64-Bit Server VM (build 28-ea+26-2195, mixed mode, sharing)
 
-Load at start: 22:16  up 36 days, 16:01, 1 user, load averages: 2.13 3.50 3.59
-Load at end: 22:28  up 36 days, 16:13, 1 user, load averages: 5.76 5.98 5.35
-
-compile-100.csv: measured on 2026-11-07, 10:39-10:50Z, with the caches of 2026-11-05.
-Load at start: 2.13 (1 min), 3.45 (5 min).
-profiles.csv, compilation-nocounters.*, compile-nolinking.aot: 2026-11-07, 10:52-11:00Z.
-Load at start: 2.25 (1 min), 3.66 (5 min).
-aottest.csv, compile-training.csv: measured again on 2026-11-07, 11:52-11:56Z, with the caches of 2026-11-05.
-Load at start: 1.73 (1 min), 2.56 (5 min).
+Load at start:  0:53  up 17 days,  2:05, 1 user, load averages: 1.61 2.66 3.06
+Load at end:  1:15  up 17 days,  2:27, 1 user, load averages: 5.60 5.62 4.91

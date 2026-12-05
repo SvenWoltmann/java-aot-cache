@@ -1,66 +1,66 @@
 results/code-compilation/apple-m5-pro/compile-training.csv: 8 runs per variant, quartiles Q1 / median / Q3
 
 nocode: java -XX:AOTCache=target/code-compilation/compile-nocode.aot -cp target/code-compilation/AotCompile.jar AotCompile 60
-  wall time [ms]:      4812.0 / 4817.9 / 4838.7
-  iteration 1 [ms]:    487.8 / 494.5 / 497.8
-  median per iteration [ms]: 494.5 172.5 151.5 122.5 99 93 90 86.5 81 70.5 66 64 65 64 70 70.5 71 72 71 64.5 72.5 65.5 65 67.5 69.5 64.5 66 75 65 66 65 66 64.5 65 65 64 64 63 63 62.5 70 68 65 62.5 66 64.5 63 62 63 62 63.5 65 63 63.5 62.5 62 62.5 62 64 62
-  iterations 1-1, mean per iteration [ms]: 487.8 / 494.5 / 497.8
-  iterations 2-5, mean per iteration [ms]: 134.3 / 136.6 / 140.4
-  iterations 6-10, mean per iteration [ms]: 82.8 / 83.7 / 85.4
-  iterations 11-20, mean per iteration [ms]: 67.6 / 68.1 / 68.3
-  iterations 21-30, mean per iteration [ms]: 67.5 / 67.8 / 68.7
-  iterations 31-40, mean per iteration [ms]: 63.9 / 64.3 / 65.0
-  iterations 41-50, mean per iteration [ms]: 63.9 / 64.6 / 66.4
-  iterations 51-60, mean per iteration [ms]: 62.5 / 62.8 / 65.0
+  wall time [ms]:      4615.7 / 4650.4 / 4682.5
+  iteration 1 [ms]:    481.5 / 490.5 / 500.5
+  median per iteration [ms]: 490.5 159 140 116 103.5 90 84.5 76.5 71.5 66 66.5 61.5 67.5 68.5 67.5 67.5 67 64 61.5 58.5 70 61.5 62 66 68 64.5 64 71.5 63 62.5 66.5 65.5 63 62.5 62.5 63 63 61 61 61 67.5 66 62.5 61 61.5 61 62 60.5 59.5 59 60 62.5 63 62.5 60.5 62 62 60.5 59 59
+  iterations 1-1, mean per iteration [ms]: 481.5 / 490.5 / 500.5
+  iterations 2-5, mean per iteration [ms]: 127.4 / 130.0 / 131.1
+  iterations 6-10, mean per iteration [ms]: 76.2 / 77.5 / 81.1
+  iterations 11-20, mean per iteration [ms]: 64.5 / 64.6 / 65.4
+  iterations 21-30, mean per iteration [ms]: 65.0 / 65.6 / 66.0
+  iterations 31-40, mean per iteration [ms]: 62.7 / 63.2 / 63.8
+  iterations 41-50, mean per iteration [ms]: 61.6 / 62.2 / 63.8
+  iterations 51-60, mean per iteration [ms]: 60.7 / 61.1 / 63.5
 
 training5: java -XX:AOTCache=target/code-compilation/compile-t5.aot -cp target/code-compilation/AotCompile.jar AotCompile 60
-  wall time [ms]:      4711.1 / 4741.4 / 4755.0
-  iteration 1 [ms]:    263.2 / 265.5 / 267.0
-  median per iteration [ms]: 265.5 138.5 114 107 96.5 121.5 114 108.5 97.5 86 86 74.5 78.5 93 84 80.5 85.5 85.5 76 70.5 77.5 74 68.5 68 66.5 72 69 67 65 67.5 66.5 66 67 66 62 62 62.5 64 64.5 61.5 61 62 65 62 61 63 64.5 61 61.5 60 61 63.5 61 61.5 60 60.5 62 59 59 59.5
-  iterations 1-1, mean per iteration [ms]: 263.2 / 265.5 / 267.0
-  iterations 2-5, mean per iteration [ms]: 113.2 / 114.1 / 114.9
-  iterations 6-10, mean per iteration [ms]: 104.7 / 105.8 / 107.5
-  iterations 11-20, mean per iteration [ms]: 80.9 / 81.2 / 82.5
-  iterations 21-30, mean per iteration [ms]: 69.1 / 69.8 / 71.2
-  iterations 31-40, mean per iteration [ms]: 63.9 / 64.0 / 64.9
-  iterations 41-50, mean per iteration [ms]: 61.9 / 62.1 / 62.8
-  iterations 51-60, mean per iteration [ms]: 60.4 / 60.7 / 60.9
+  wall time [ms]:      4579.6 / 4582.2 / 4781.8
+  iteration 1 [ms]:    262.0 / 265.0 / 297.2
+  median per iteration [ms]: 265 143.5 111 98.5 94 132.5 117 102.5 94.5 78 85.5 73 74 85.5 83.5 80.5 81 85.5 74 67 72.5 68.5 67 69.5 67 68 66 67.5 65.5 65 64 64 65.5 63 61 62.5 64 60.5 61.5 60 61 61.5 62 60 59 59.5 63 63.5 60 59 60 59 58 59 61 59 57 57 56.5 57
+  iterations 1-1, mean per iteration [ms]: 262.0 / 265.0 / 297.2
+  iterations 2-5, mean per iteration [ms]: 109.8 / 111.0 / 120.9
+  iterations 6-10, mean per iteration [ms]: 103.4 / 103.9 / 108.3
+  iterations 11-20, mean per iteration [ms]: 78.1 / 78.6 / 80.9
+  iterations 21-30, mean per iteration [ms]: 67.1 / 67.6 / 68.9
+  iterations 31-40, mean per iteration [ms]: 62.2 / 62.5 / 63.6
+  iterations 41-50, mean per iteration [ms]: 60.5 / 60.8 / 61.2
+  iterations 51-60, mean per iteration [ms]: 57.9 / 58.2 / 58.7
 
 training20: java -XX:AOTCache=target/code-compilation/compile-code.aot -cp target/code-compilation/AotCompile.jar AotCompile 60
-  wall time [ms]:      4581.1 / 4588.8 / 4603.3
-  iteration 1 [ms]:    258.0 / 258.5 / 261.5
-  median per iteration [ms]: 258.5 138 113 100.5 82 76 77 76 76 81 84.5 81 79 79.5 80 70.5 70.5 70 72.5 67.5 76.5 69 67.5 68.5 70 67 71.5 79 80 65 66 67.5 66.5 65 63.5 63.5 64 67 63 63 71 67 69 64.5 67 63.5 65 64 62 62.5 62 66 65.5 62 62 62 64 63.5 64 62
-  iterations 1-1, mean per iteration [ms]: 258.0 / 258.5 / 261.5
-  iterations 2-5, mean per iteration [ms]: 106.9 / 108.0 / 110.6
-  iterations 6-10, mean per iteration [ms]: 77.0 / 77.3 / 77.5
-  iterations 11-20, mean per iteration [ms]: 75.1 / 75.5 / 75.7
-  iterations 21-30, mean per iteration [ms]: 71.1 / 71.5 / 71.8
-  iterations 31-40, mean per iteration [ms]: 64.6 / 64.8 / 65.0
-  iterations 41-50, mean per iteration [ms]: 65.2 / 65.5 / 65.6
-  iterations 51-60, mean per iteration [ms]: 63.2 / 63.3 / 63.7
+  wall time [ms]:      4420.1 / 4436.0 / 4468.9
+  iteration 1 [ms]:    251.8 / 255.0 / 261.0
+  median per iteration [ms]: 255 132 105 86 81 73 73.5 71 72.5 82 77.5 78 78.5 79.5 70 65.5 67.5 71.5 70 65.5 78.5 70.5 65 68 73 68 65 75.5 67.5 64 64.5 66 63 68 64 62 64.5 61.5 62 60 79 65 64 62 66.5 63 61 59 59 62 61 63 61 60.5 60.5 63 61 59.5 59 60
+  iterations 1-1, mean per iteration [ms]: 251.8 / 255.0 / 261.0
+  iterations 2-5, mean per iteration [ms]: 99.8 / 101.0 / 103.7
+  iterations 6-10, mean per iteration [ms]: 74.0 / 74.0 / 75.5
+  iterations 11-20, mean per iteration [ms]: 71.8 / 72.2 / 73.3
+  iterations 21-30, mean per iteration [ms]: 69.5 / 69.7 / 70.0
+  iterations 31-40, mean per iteration [ms]: 63.2 / 63.5 / 64.0
+  iterations 41-50, mean per iteration [ms]: 63.6 / 64.2 / 64.9
+  iterations 51-60, mean per iteration [ms]: 60.5 / 60.8 / 61.5
 
 training60: java -XX:AOTCache=target/code-compilation/compile-t60.aot -cp target/code-compilation/AotCompile.jar AotCompile 60
-  wall time [ms]:      4541.1 / 4546.7 / 4631.7
-  iteration 1 [ms]:    253.0 / 256.0 / 263.0
-  median per iteration [ms]: 256 141 125.5 108 96.5 76 75 77 74 79.5 87.5 81 78.5 88 82.5 69.5 72.5 71 74.5 69 65 67 68 67 63.5 64.5 64 65.5 68 65 64 64 67 65.5 63 65 65 64.5 67 66 67 64.5 64.5 64 63.5 62.5 63 65 62 62 62 63 65 62 61.5 61 63.5 64 62 62
-  iterations 1-1, mean per iteration [ms]: 253.0 / 256.0 / 263.0
-  iterations 2-5, mean per iteration [ms]: 117.0 / 117.9 / 118.2
-  iterations 6-10, mean per iteration [ms]: 75.8 / 76.1 / 76.8
-  iterations 11-20, mean per iteration [ms]: 76.8 / 77.2 / 78.4
-  iterations 21-30, mean per iteration [ms]: 65.3 / 65.5 / 67.3
-  iterations 31-40, mean per iteration [ms]: 64.5 / 64.8 / 66.0
-  iterations 41-50, mean per iteration [ms]: 63.2 / 63.7 / 65.2
-  iterations 51-60, mean per iteration [ms]: 62.3 / 62.6 / 64.0
+  wall time [ms]:      4392.4 / 4403.9 / 4464.8
+  iteration 1 [ms]:    248.8 / 251.0 / 253.5
+  median per iteration [ms]: 251 131 114.5 98.5 84 74 72 72.5 74 75 74 79 81 77 74 74.5 81.5 70 68.5 68 69 68 67.5 65 64.5 69 69.5 64 64.5 64 64.5 64.5 62 61 63 64 63 62.5 62.5 61.5 65.5 63 63 61 61.5 61.5 60.5 60.5 64.5 63 61 59 59 60 62.5 62.5 61.5 61 59.5 60
+  iterations 1-1, mean per iteration [ms]: 248.8 / 251.0 / 253.5
+  iterations 2-5, mean per iteration [ms]: 106.2 / 107.5 / 109.2
+  iterations 6-10, mean per iteration [ms]: 72.4 / 73.5 / 74.0
+  iterations 11-20, mean per iteration [ms]: 73.8 / 74.3 / 74.5
+  iterations 21-30, mean per iteration [ms]: 65.6 / 66.2 / 68.1
+  iterations 31-40, mean per iteration [ms]: 62.1 / 62.8 / 63.9
+  iterations 41-50, mean per iteration [ms]: 61.8 / 62.1 / 63.5
+  iterations 51-60, mean per iteration [ms]: 60.0 / 60.3 / 61.3
 
 nocounters: java -XX:AOTCache=target/code-compilation/compile-nocounters.aot -cp target/code-compilation/AotCompile.jar AotCompile 60
-  wall time [ms]:      4562.9 / 4583.2 / 4591.6
-  iteration 1 [ms]:    240.0 / 242.0 / 245.5
-  median per iteration [ms]: 242 113.5 95 82 77 71 71 73 78 77 76.5 77 76.5 72 70 69.5 69 70 68 66 74.5 69 70 70 73 71.5 73 77.5 71.5 69 71 74.5 69.5 69 68 68.5 69.5 69 68 67 73 72.5 70 70.5 69.5 69.5 68 67.5 66 67 68.5 70.5 67 66 66 69 67 66.5 67 66.5
-  iterations 1-1, mean per iteration [ms]: 240.0 / 242.0 / 245.5
-  iterations 2-5, mean per iteration [ms]: 91.4 / 92.1 / 92.7
-  iterations 6-10, mean per iteration [ms]: 72.1 / 74.0 / 74.4
-  iterations 11-20, mean per iteration [ms]: 70.7 / 71.6 / 72.5
-  iterations 21-30, mean per iteration [ms]: 71.3 / 71.7 / 72.2
-  iterations 31-40, mean per iteration [ms]: 69.1 / 69.3 / 69.8
-  iterations 41-50, mean per iteration [ms]: 68.9 / 69.2 / 69.4
-  iterations 51-60, mean per iteration [ms]: 67.4 / 68.1 / 68.3
+  wall time [ms]:      4428.0 / 4447.7 / 4481.0
+  iteration 1 [ms]:    240.2 / 242.0 / 244.0
+  median per iteration [ms]: 242 119.5 94 78.5 74.5 69 68 67 69 68.5 66.5 74 73 72 72.5 73.5 64.5 65 66.5 64 75 68 68 69.5 73 73 69.5 74.5 70.5 68 68.5 69 68 67.5 66.5 67.5 67 67.5 65.5 65 70 70 69 66 67.5 66 65.5 64.5 64 65 65 67.5 67 64 65 65.5 65 64 63 65
+  iterations 1-1, mean per iteration [ms]: 240.2 / 242.0 / 244.0
+  iterations 2-5, mean per iteration [ms]: 90.9 / 91.6 / 92.2
+  iterations 6-10, mean per iteration [ms]: 67.7 / 68.8 / 69.8
+  iterations 11-20, mean per iteration [ms]: 68.8 / 69.0 / 70.4
+  iterations 21-30, mean per iteration [ms]: 70.5 / 70.8 / 71.9
+  iterations 31-40, mean per iteration [ms]: 66.6 / 67.2 / 67.4
+  iterations 41-50, mean per iteration [ms]: 66.5 / 66.7 / 67.2
+  iterations 51-60, mean per iteration [ms]: 64.8 / 65.0 / 66.0

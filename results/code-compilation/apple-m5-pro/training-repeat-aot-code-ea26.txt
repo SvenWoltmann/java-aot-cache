@@ -1,0 +1,46 @@
+AOT code per cache of the training-length repeat on 28-ea+26, from -Xlog:aot of one round (2026-12-05)
+
+### t5a.aot
+Mapped 27947296 bytes at address 0x0000000132914010 from AOT Code Cache
+Loaded 6189 AOT code entries from AOT Code Cache
+Read 1008 preload entries from AOT Code Cache
+
+### t5b.aot
+Mapped 28486568 bytes at address 0x0000000142914010 from AOT Code Cache
+Loaded 6205 AOT code entries from AOT Code Cache
+Read 1035 preload entries from AOT Code Cache
+
+### t5c.aot
+Mapped 28037656 bytes at address 0x0000000140914010 from AOT Code Cache
+Loaded 6215 AOT code entries from AOT Code Cache
+Read 1027 preload entries from AOT Code Cache
+
+### t20a.aot
+Mapped 46495136 bytes at address 0x000000013e914010 from AOT Code Cache
+Loaded 7652 AOT code entries from AOT Code Cache
+Read 1807 preload entries from AOT Code Cache
+
+### t20b.aot
+Mapped 47178136 bytes at address 0x0000000140604010 from AOT Code Cache
+Loaded 7685 AOT code entries from AOT Code Cache
+Read 1833 preload entries from AOT Code Cache
+
+### t20c.aot
+Mapped 47527440 bytes at address 0x0000000132914010 from AOT Code Cache
+Loaded 7724 AOT code entries from AOT Code Cache
+Read 1863 preload entries from AOT Code Cache
+
+### t60a.aot
+Mapped 59042664 bytes at address 0x0000000140914010 from AOT Code Cache
+Loaded 8524 AOT code entries from AOT Code Cache
+Read 2344 preload entries from AOT Code Cache
+
+### t60b.aot
+Mapped 60717280 bytes at address 0x0000000143604010 from AOT Code Cache
+Loaded 8568 AOT code entries from AOT Code Cache
+Read 2378 preload entries from AOT Code Cache
+
+### t60c.aot
+Mapped 61423184 bytes at address 0x0000000142114010 from AOT Code Cache
+Loaded 8621 AOT code entries from AOT Code Cache
+Read 2402 preload entries from AOT Code Cache
