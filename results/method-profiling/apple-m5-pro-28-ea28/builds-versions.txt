@@ -1,0 +1,6 @@
+openjdk version "28-ea" 2027-03-23
+OpenJDK Runtime Environment (build 28-ea+28-2339)
+OpenJDK 64-Bit Server VM (build 28-ea+28-2339, mixed mode, sharing)
+openjdk version "25.0.2" 2026-01-20
+OpenJDK Runtime Environment (build 25.0.2+10-69)
+OpenJDK 64-Bit Server VM (build 25.0.2+10-69, mixed mode, sharing)

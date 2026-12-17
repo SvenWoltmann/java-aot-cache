@@ -1,0 +1,25 @@
+results/method-profiling/apple-m5-pro-28-ea28/lambda-java28.csv: 10 runs per variant, quartiles Q1 / median / Q3
+
+none: java28 -cp target/method-profiling/lambda/28/AotLambda.jar AotLambda 30
+  wall time [ms]:      1299.1 / 1300.1 / 1303.5
+  iteration 1 [ms]:    49.5 / 50.0 / 51.0
+  median per iteration [ms]: 50 27 24 23.5 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24
+  iterations 1-1, mean per iteration [ms]: 49.5 / 50.0 / 51.0
+  iterations 2-5, mean per iteration [ms]: 24.5 / 24.6 / 24.8
+  iterations 6-30, mean per iteration [ms]: 23.8 / 23.9 / 24.0
+
+noreplay: java28 -XX:+UnlockDiagnosticVMOptions -XX:-AOTReplayTraining -XX:AOTCache=target/method-profiling/lambda/28/AotLambda.aot -cp target/method-profiling/lambda/28/AotLambda.jar AotLambda 30
+  wall time [ms]:      1283.0 / 1287.2 / 1292.4
+  iteration 1 [ms]:    47.8 / 49.0 / 50.2
+  median per iteration [ms]: 49 28 25 24 23 24 24 24 24 24 24 24 24 24 23.5 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24
+  iterations 1-1, mean per iteration [ms]: 47.8 / 49.0 / 50.2
+  iterations 2-5, mean per iteration [ms]: 25.0 / 25.0 / 25.3
+  iterations 6-30, mean per iteration [ms]: 23.8 / 23.8 / 24.0
+
+profiles: java28 -XX:AOTCache=target/method-profiling/lambda/28/AotLambda.aot -cp target/method-profiling/lambda/28/AotLambda.jar AotLambda 30
+  wall time [ms]:      3208.3 / 3213.2 / 3225.7
+  iteration 1 [ms]:    116.5 / 117.0 / 117.0
+  median per iteration [ms]: 117 87.5 88 88 88 88 88 88 88 88 88 88 88 88 88 88 88 88 88 88 88 88 88 88 88 88 88 88 88 88
+  iterations 1-1, mean per iteration [ms]: 116.5 / 117.0 / 117.0
+  iterations 2-5, mean per iteration [ms]: 87.5 / 87.8 / 88.1
+  iterations 6-30, mean per iteration [ms]: 88.0 / 88.1 / 88.3
